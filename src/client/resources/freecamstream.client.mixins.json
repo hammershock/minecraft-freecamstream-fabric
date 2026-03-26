@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "ai.openclaw.demo.freecamstream.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererMixin",
+    "MinecraftAccessor",
+    "EntityRenderDispatcherMixin",
+    "LivingEntityRendererMixin",
+    "LevelRendererPlayerRedirectMixin",
+    "LevelRendererVisibleEntitiesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

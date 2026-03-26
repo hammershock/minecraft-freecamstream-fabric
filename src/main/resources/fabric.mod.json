@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "freecamstream",
+  "version": "${version}",
+  "name": "Freecam Stream",
+  "description": "Fabric client mod that captures a detached freecam-style observer view and streams it to localhost.",
+  "authors": ["Hanmo Zhang"],
+  "contact": {
+    "homepage": "https://github.com/hammershock/minecraft-freecamstream-fabric",
+    "sources": "https://github.com/hammershock/minecraft-freecamstream-fabric"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ai.openclaw.demo.freecamstream.FreecamStreamClientMod"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "freecamstream.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
